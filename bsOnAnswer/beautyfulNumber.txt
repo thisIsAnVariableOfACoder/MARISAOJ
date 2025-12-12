@@ -1,0 +1,21 @@
+find x min: (beaunum <= x) >= k
+
+find x max: (beaunum < x) <= k-1
+	find x max: (beaunum <= x) <= k-1 -> x+1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
